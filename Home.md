@@ -26,4 +26,12 @@ VCC | CN6-4 (3.3V)
 * Enable the NVIC<br>
 <img width="778" height="283" alt="Image" src="https://github.com/user-attachments/assets/4c1ac5bf-bc10-4303-a217-159c9b61c2ee" />
 
+## Timer 15
+* Enable Timer 15 `Internal Clock`.
+* Enable `auto-reload preload`.
+* Set Trigger Event Selection to `Update Event`.
+
+
+
+
 *** Work in progress ***
