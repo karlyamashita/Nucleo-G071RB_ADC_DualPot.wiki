@@ -15,7 +15,7 @@ VCC | CN6-4 (3.3V)
 
 ***
 
-## Timer 15
+### Timer 15
 * Enable Timer 15 `Internal Clock`.
 * Enable `auto-reload preload`.
 * Set Trigger Event Selection to `Update Event`.<br>
