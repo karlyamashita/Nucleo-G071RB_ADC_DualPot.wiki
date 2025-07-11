@@ -1,10 +1,10 @@
 Welcome to the Nucleo-G071RB_ADC_DualPot wiki!
 
-## Hardware
+### Hardware
 * NUCLEO-G071RB
 * Waveshare Analog [test board ](https://www.waveshare.com/analog-test-board.htm)
 
-## Connection
+### Connection
 | Analog Board | NUCLEO_G071RB |
 | --- | --- |
 ADC1 | CN8-A0
@@ -12,14 +12,18 @@ ADC2 | CN8-A1
 GND | CN6-GND
 VCC | CN6-4 (3.3V)
 
+
+***
+
+
 ### ADC1 configuration
-Configure ADC1 to use IN0 and IN1. We're going to used Timer 15 to trigger an ADC conversion every 1 ms.
+* Configure ADC1 to use IN0 and IN1. We're going to used Timer 15 to trigger an ADC conversion every 1 ms.<br>
 <img width="781" height="642" alt="Image" src="https://github.com/user-attachments/assets/6703c923-32ac-415b-b583-07266a0ab937" />
 
-Add DMA and change to `Circular`
+* Add DMA and change to `Circular`<br>
 <img width="765" height="450" alt="image" src="https://github.com/user-attachments/assets/3f46823e-013f-43bf-957a-b5ce86383533" />
 
-Enable the NVIC
+* Enable the NVIC<br>
 <img width="778" height="283" alt="Image" src="https://github.com/user-attachments/assets/4c1ac5bf-bc10-4303-a217-159c9b61c2ee" />
 
 *** Work in progress ***
