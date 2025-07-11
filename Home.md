@@ -11,3 +11,13 @@ ADC1 | CN8-A0
 ADC2 | CN8-A1
 GND | CN6-GND
 VCC | CN6-4 (3.3V)
+
+### ADC1 configuration
+Configure ADC1 to use IN0 and IN1.
+<img width="781" height="642" alt="Image" src="https://github.com/user-attachments/assets/6703c923-32ac-415b-b583-07266a0ab937" />
+
+Add DMA and change to `Circular`
+<img width="765" height="450" alt="image" src="https://github.com/user-attachments/assets/3f46823e-013f-43bf-957a-b5ce86383533" />
+
+Enable the NVIC
+
