@@ -20,4 +20,6 @@ Add DMA and change to `Circular`
 <img width="765" height="450" alt="image" src="https://github.com/user-attachments/assets/3f46823e-013f-43bf-957a-b5ce86383533" />
 
 Enable the NVIC
+<img width="778" height="283" alt="Image" src="https://github.com/user-attachments/assets/4c1ac5bf-bc10-4303-a217-159c9b61c2ee" />
 
+*** Work in progress ***
