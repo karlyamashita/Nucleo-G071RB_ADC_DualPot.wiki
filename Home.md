@@ -33,8 +33,12 @@ VCC | CN6-4 (3.3V)
 
 
 ### USART2
-Configure USART2 for Asynchronous. Add DMA and set USART2_RX for `Circular` mode. USART2_TX is `Normal` mode
+Configure USART2 for Asynchronous. 
+* Add DMA and set USART2_RX for `Circular` mode. 
+* USART2_TX is `Normal` mode. 
+* Enable the NVIC.
 <img width="780" height="522" alt="Image" src="https://github.com/user-attachments/assets/cc82c3a6-41bb-4439-ac01-ccc4092e786c" />
+<img width="770" height="324" alt="Image" src="https://github.com/user-attachments/assets/865c08b7-a80b-420c-a453-35c74f064f36" />
 
 
 *** Work in progress ***
